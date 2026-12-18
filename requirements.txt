@@ -1,8 +1,7 @@
-fastapi==0.112.1
-requests==2.32.3
-RGBMatrixEmulator==0.11.6
-typing_extensions==4.12.2
-uvicorn==0.30.6
-python-multipart==0.0.17
-typing_extensions==4.12.2
-numpy==1.26.3
+fastapi==0.168.3
+requests==2.34.2
+RGBMatrixEmulator==0.20.0
+typing_extensions==4.16.0
+uvicorn==0.58.0
+python-multipart==0.0.36
+numpy==2.5.5
