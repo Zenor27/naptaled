@@ -14,7 +14,7 @@ MATRIX_SIZE = 64
 
 def is_raspberry() -> bool:
     """Check if the current device is the Raspberry Pi."""
-    return os.uname().machine == "armv6l"
+    return os.uname().machine in ("armv6l", "armv7l", "aarch64")
 
 
 if is_raspberry() and not TYPE_CHECKING:
